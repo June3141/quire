@@ -1,0 +1,8 @@
+# direnv config (committed). Run `direnv allow` once to enable.
+
+# Load per-machine config / secrets from .env (git-ignored).
+dotenv_if_exists
+
+# Activate the uv-managed virtualenv so `python` / `quire-smoke` work without `uv run`.
+export VIRTUAL_ENV="$PWD/.venv"
+PATH_add "$PWD/.venv/bin"
