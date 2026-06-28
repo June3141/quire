@@ -262,10 +262,12 @@ tags
 # End of https://www.toptal.com/developers/gitignore/api/python,vim,macos,linux,visualstudiocode
 
 ### Project ###
-# Secrets / local config
+# Secrets / local config — only the *.example templates are committed
 .env
 .env.*
 !.env.example
+.envrc
+!.envrc.example
 
 # Scanned PDFs and ingested book data
 /data/
