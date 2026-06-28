@@ -21,3 +21,5 @@ We record every architecturally significant decision as a short, immutable ADR
 | [0005](0005-hand-rolled-provider-abstraction.md) | Hand-roll the provider abstraction (no LLM framework) | Accepted |
 | [0006](0006-git-branching-and-squash-merge.md) | Git branching: main / develop / feature + squash merge | Accepted |
 | [0007](0007-env-and-direnv.md) | Configuration via .env + direnv (.envrc) | Accepted |
+| [0008](0008-secret-scanning.md) | Secret scanning (layered) | Accepted |
+| [0009](0009-dependency-vulnerability-policy.md) | Dependency vulnerability policy (CI detect + block, no Dependabot PRs) | Accepted |
